@@ -6,5 +6,7 @@ Portfolio Eri is just the average joe's website. It just has simple graphics and
 ## Try it
 https://dakiddo-eri.github.io/Portfolio-Eri/
 
-## Features
-to be honest, it is jsut the average-joe's portfolio site, yea
+## What was used
+HTML - for the page structure
+CSS - for the styling and responsive layout
+JavaScript - modals and copying interactions
