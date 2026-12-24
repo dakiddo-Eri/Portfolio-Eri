@@ -223,6 +223,15 @@
             flex: 1;
         }
 
+        .modal-body {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .modal-link {
+            display: inline-flex;
+        }
+
         .tags {
             display: flex;
             flex-wrap: wrap;
@@ -401,7 +410,7 @@
             <span class="badge">Available for opportunities</span>
             <h1>Hi, I'm Nguyen, I build reliable Python Backend code and nice looking CSS styling.</h1>
             <p>
-                I'm a Web Developer and Python Developer who bla bla blash #placeholder
+                I'm a Web Developer and Python Developer focused on reliable backends and thoughtful interfaces.
             </p>
             <div class="btn-group">
                 <a href="#projects" class="btn btn-primary">View Projects</a>
@@ -412,7 +421,7 @@
         <section id="projects">
             <div class="section-header">
                 <h2>Cool Projects</h2>
-                <p>A fe things I've designed and built, either by myself or with the help of a team.</p>
+                <p>A few things I've designed and built, either by myself or with the help of a team.</p>
             </div>
 
             <div class="projects-grid">
@@ -421,7 +430,7 @@
                     <div class="card-thumb">Project Preview 01</div>
                     <div class="card-body">
                         <h3 class="card-title">Project @bunnyguy</h3>
-                        <p class="carddesc">
+                        <p class="card-desc">
                             This project is a website dedicated to a Hack Club organizer as a present for him!
                         </p>
                         <div class="tags">
@@ -430,7 +439,7 @@
                         </div>
                         <button class="card-link"
                                 type="button"
-                                onclick="openModal('Project @bunnyguy', 'https://github.com/dakiddo-Eri/Project--bunnyguy     This project was built in 2 days as a quick present for the Hack Club YSWS Program Organizer, Voyage, Nick Do. It features a very nice looking binder, has stamps and moveable / editable sticky notes. This also features a fun little video on the last tab.')">
+                                onclick="openModal('Project @bunnyguy', 'This project was built in 2 days as a quick present for the Hack Club YSWS Program Organizer, Voyage, Nick Do. It features a polished binder, stamps, and movable or editable sticky notes, plus a short video on the final tab.', 'https://github.com/dakiddo-Eri/Project--bunnyguy')">
                             View Project
                         </button>
                     </div>
@@ -450,15 +459,153 @@
                             <span class="tag">Python</span>
                             <span class="tag">WebSockets</span>
                         </div>
-                        <button class="card-link" onclick="openModal('Chatty', 'https://github.com/dakiddo-Eri/Chatty    This is a Terminal app where you can text other people on the same people. This supports standard AES-256 encryption by defualt. This also lets you do direct messages so you can privately send messages. It has been tested and even the server hoster itself can not see messages.')">
+                        <button class="card-link" type="button" onclick="openModal('Chatty', 'A colorful terminal app for texting other users. It supports AES-256 encryption by default and private direct messages, so users can communicate securely.', 'https://github.com/dakiddo-Eri/Chatty')">
                             View Details
                         </button>
                     </div>
                 </article>
 
                 <!--proj 3-->
+                <article class="card">
+                    <div class="card-thumb" style="background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%); color: #3730a3;">
+                        Project Preview 03
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Portfolio Eri</h3>
+                        <p class="card-desc">
+                            Portfolio Eri is the very website you're looking at right now. 
+                        </p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <button class="card-link" type="button" onclick="openModal('Portfolio Eri', 'The very website you are looking at. It features a clean, modern layout with simple, responsive styling.', 'https://github.com/dakiddo-Eri/Portfolio-Eri')">
+                            View Details
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!--about & skills-->
+        <section id="about">
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="section-header" style="margin-bottom: 20px;">
+                        <h2>About Me</h2>
+                    </div>
+                    <p>
+                        Hey there, I'm Nguyen V. Ngo, a developer who builds web experiences and Python backends.
+                    </p>
+                    <p>
+                        Outside of work, I enjoy learning new tools and improving my design and development skills.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="section-header" style="margin-bottom: 20px;">
+                        <h2>Skills &amp; Tools</h2>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-pill">HTML &amp; CSS</span>
+                        <span class="skill-pill">JavaScript</span>
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">DaVinci Resolve</span>
+                        <span class="skill-pill">Customer Support</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--contact-->
+        <section id="contact">
+            <div class="contact-box">
+                <div>
+                    <h3>Let's work together</h3>
+                    <p>Have a project in mind, want me to work with your team, or just want to say hi? Feel free to reach out to any of my contacts below. It's also fine if you're contacting me with a query about your non-profit, I'll gladly work for that too!</p>
+                </div>
+                <div class="btn-group">
+                    <a href="mailto:dakiddoextra@gmail.com" class="btn btn-primary">Email Me</a>
+                    <a href="tel:+1916 519 0909" class="btn btn-secondary">Phone: (000) 000-0000</a>
+                    <button id="copyEmailBtn" type="button" class="btn btn-secondary" onclick="copyEmail()">Copy Email</button>
+                </div>
             </div>
         </section>
     </main>
+
+    <!--footer-->
+    <footer>
+        <div class="container footer-inner">
+            <span>© 2026 Nguyen V. Ngo. All rights reserved. Code is available through this site's GitHub.</span>
+            <div class="social-links">
+                <a href="https://github.com/dakiddo-Eri" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://dakiddo-eri.github.io/Portfolio-Eri/" target="_blank" rel="noopener">Portfolio Eri</a>
+            </div>
+        </div>
+    </footer>
+
+    <!--project details modal-->
+    <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="closeModalOnBackdrop(event)">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="modalTitle"></h3>
+                <button class="close-btn" type="button" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            </div>
+            <p id="modalBody" class="modal-body"></p>
+            <a id="modalLink" class="btn btn-primary modal-link" href="#" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('projectModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalBody = document.getElementById('modalBody');
+
+        function openModal(title, description, url) {
+            modalTitle.textContent = title;
+            modalBody.textContent = description;
+            document.getElementById('modalLink').href = url;
+            modal.classList.add('open');
+        }
+
+        function closeModal(){
+            modal.classList.remove('open');
+        }
+
+        function closeModalOnBackdrop(event) {
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+
+        async function copyEmail() {
+            const email = 'dakiddoextra@gmail.com';
+            const btn = document.getElementById('copyEmailBtn');
+
+            try {
+                await navigator.clipboard.writeText(email);
+            } catch (error) {
+                const input = document.createElement('textarea');
+                input.value = email;
+                input.style.position = 'fixed';
+                input.style.opacity = '0';
+                document.body.appendChild(input);
+                input.select();
+                document.execCommand('copy');
+                input.remove();
+            }
+
+            btn.textContent = 'Copied!';
+            setTimeout(() => {
+                btn.textContent = 'Copy Email';
+            }, 2000);
+        }
+
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
 </body>
 </html>
