@@ -203,6 +203,12 @@
             font-size: 0.9rem;
         }
 
+        .card-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
         .card-body {
             padding: 24px;
             flex: 1;
@@ -427,7 +433,7 @@
             <div class="projects-grid">
                 <!--proj 1-->
                 <article class="card">
-                    <div class="card-thumb">Project Preview 01</div>
+                    <div class="card-thumb"><img src="assets/bunnyguy.png" alt="Project @bunnyguy"></div>
                     <div class="card-body">
                         <h3 class="card-title">Project @bunnyguy</h3>
                         <p class="card-desc">
@@ -447,8 +453,8 @@
 
                 <!--proj 2-->
                 <article class="card">
-                    <div class="card-thumb" style="background: linear-gradient(135deg, #dbeafe 0%, #bfbdfe 100%); color: #1e40af;">
-                        Project Preview 02
+                    <div class="card-thumb">
+                        <img src="assets/chatty.png" alt="Chatty">
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">Chatty</h3>
@@ -467,8 +473,8 @@
 
                 <!--proj 3-->
                 <article class="card">
-                    <div class="card-thumb" style="background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%); color: #3730a3;">
-                        Project Preview 03
+                    <div class="card-thumb">
+                        <img src="assets/portfolio.png" alt="Portfolio Eri project preview">
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">Portfolio Eri</h3>
@@ -495,7 +501,7 @@
                         <h2>About Me</h2>
                     </div>
                     <p>
-                        Hey there, I'm Nguyen V. Ngo, a developer who builds web experiences and Python backends.
+                        Hey there, I'm Nguyen V. Ngo, a developer who builds web experiences and Python backends. I also help run a couple non-profits like The Hacko Foundation which is still in the works. I also like working on a lot of projects for Hack Club so I can get some moolah 🤑.
                     </p>
                     <p>
                         Outside of work, I enjoy swimming, running, cross country, yea. I also help run a couple of non-profits like The Hacko Foundation.
@@ -526,7 +532,7 @@
                 </div>
                 <div class="btn-group">
                     <a href="mailto:dakiddoextra@gmail.com" class="btn btn-primary">Email Me</a>
-                    <a href="tel:+1916 519 0909" class="btn btn-secondary">Phone: (916) 519 0909</a>
+                    <a href="tel:+19165190909" class="btn btn-secondary">Phone: (916) 519 0909</a>
                     <button id="copyEmailBtn" type="button" class="btn btn-secondary" onclick="copyEmail()">Copy Email</button>
                 </div>
             </div>
@@ -595,7 +601,7 @@
                 input.remove();
             }
 
-            btn.textContent = 'Copied!';
+            btn.textContent = 'Copied! :3';
             setTimeout(() => {
                 btn.textContent = 'Copy Email';
             }, 2000);
